@@ -26,7 +26,7 @@ const majubaQuery = encodeURIComponent("Majuba Road Car Park Redcar TS10 5BJ");
 const majubaMapsUrl = `https://www.google.com/maps/search/?api=1&query=${majubaQuery}`;
 
 export const metadata: Metadata = {
-  title: "Fish and Chips Redcar Seafront | Pier Vista Fish & Chips",
+  title: { absolute: "Redcar Seafront Guide | Parking & Fish and Chips | Pier Vista" },
   description:
     "Traditional fish and chips on Redcar seafront, directly opposite the Redcar Beacon. Seating inside, takeaway available, dog friendly, disabled access and nearby parking at Majuba.",
   alternates: {
@@ -104,7 +104,7 @@ const structuredData = {
       servesCuisine: ["Fish and chips", "British", "Seafood"],
       acceptsReservations: false,
       foundingDate: "2013",
-      hasMenu: `${siteUrl}/#menu`,
+      hasMenu: `${siteUrl}/menu`,
       sameAs: [facebookUrl],
       address: {
         "@type": "PostalAddress",
@@ -263,7 +263,7 @@ export default function FishAndChipsRedcarSeafrontPage() {
 
             <div className="mt-8 flex flex-wrap gap-3">
               <a
-                href="/#menu"
+                href="/menu"
                 className="rounded-2xl bg-amber-400 px-6 py-3 font-black text-black shadow-lg shadow-amber-400/20 transition hover:bg-amber-300"
               >
                 View Menu
@@ -464,7 +464,7 @@ export default function FishAndChipsRedcarSeafrontPage() {
 
             <div className="mt-8 flex flex-wrap gap-3">
               <a
-                href="/#menu"
+                href="/menu"
                 className="rounded-2xl bg-amber-400 px-6 py-3 font-black text-black shadow-lg shadow-amber-400/20 transition hover:bg-amber-300"
               >
                 View Full Menu

@@ -80,7 +80,7 @@ const menuSections: { title: string; intro: string; items: MenuItem[] }[] = [
 ];
 
 export const metadata: Metadata = {
-  title: "Pier Vista Menu | Fish & Chips, Kids Meals & Prices in Redcar",
+  title: { absolute: "Pier Vista Menu & Prices | Fish & Chips Redcar" },
   description:
     "View the Pier Vista Fish & Chips menu in Redcar. Cod and chips, kids meals, pensioners specials, sides, sauces and takeaway food on Redcar seafront opposite Redcar Beacon.",
   alternates: {
@@ -105,10 +105,14 @@ export const metadata: Metadata = {
   },
 };
 
-const getFirstPrice = (price: string) => {
-  const match = price.match(/£?([0-9]+(?:\.[0-9]{1,2})?)/);
-  return match?.[1];
-};
+// Convert each displayed option to pounds, including prices written in pence.
+const getPrices = (displayPrice: string): string[] =>
+  displayPrice.split("/").flatMap((option) => {
+    const match = option.trim().match(/^(?:£)?(\d+(?:\.\d{1,2})?)(p)?$/i);
+    if (!match) return [];
+    const pounds = Number(match[1]) / (match[2] ? 100 : 1);
+    return [pounds.toFixed(2)];
+  });
 
 const faqItems = [
   {
@@ -179,19 +183,19 @@ const structuredData = {
         name: section.title,
         description: section.intro,
         hasMenuItem: section.items.map((item) => {
-          const price = getFirstPrice(item.price);
+          const prices = getPrices(item.price);
 
           return {
             "@type": "MenuItem",
             name: item.name,
             description: item.note || item.name,
-            ...(price
+            ...(prices.length
               ? {
-                  offers: {
+                  offers: prices.map((price) => ({
                     "@type": "Offer",
                     priceCurrency: "GBP",
                     price,
-                  },
+                  })),
                 }
               : {}),
           };

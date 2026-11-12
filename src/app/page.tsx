@@ -26,7 +26,7 @@ type MenuItem = {
 const SITE_URL = "https://www.fishandchipsredcar.co.uk";
 
 export const metadata: Metadata = {
-  title: "Pier Vista Fish & Chips Redcar | Seafront Chippy Opposite Redcar Beacon",
+  title: { absolute: "Pier Vista Fish & Chips | Redcar Seafront" },
   description:
     "Traditional fish and chips on Redcar seafront, opposite Redcar Beacon. Family run since 2013 with indoor seating, takeaway, kids meals, high chairs and proper cod & chips.",
   alternates: { canonical: SITE_URL },
@@ -804,9 +804,9 @@ function OpeningTimesSection() {
             </p>
 
             <p>
-              Popular searches we naturally serve include fish and chips Redcar,
-              fish and chips near Redcar Beacon, places to eat on Redcar
-              seafront and family friendly takeaway food near Majuba Beach.
+              Planning your visit? View our menu and prices before you arrive,
+              or use our seafront guide for parking and nearby attractions.
+              Check the latest opening update on Facebook before travelling.
             </p>
           </div>
         </div>
