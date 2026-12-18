@@ -10,7 +10,7 @@ export const metadata: Metadata = {
     template: "%s | Pier Vista Fish & Chips",
   },
   description:
-    "Enjoy traditional fish and chips opposite Redcar Beacon. Eat in, take away or order delivery. View Pier Vista’s menu, prices, opening updates and directions.",
+    "Enjoy traditional fish and chips opposite Redcar Beacon. Eat in or take away. View Pier Vista’s menu, prices, opening updates and directions.",
   keywords: [
     "fish and chips Redcar",
     "Redcar fish and chips",
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Fish & Chips Redcar Seafront | Pier Vista",
     description:
-      "Enjoy traditional fish and chips opposite Redcar Beacon. Eat in, take away or order delivery. View Pier Vista’s menu, prices, opening updates and directions.",
+      "Enjoy traditional fish and chips opposite Redcar Beacon. Eat in or take away. View Pier Vista’s menu, prices, opening updates and directions.",
     url: siteUrl,
     siteName: "Pier Vista Fish & Chips",
     images: [
@@ -45,7 +45,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Fish & Chips Redcar Seafront | Pier Vista",
     description:
-      "Enjoy traditional fish and chips opposite Redcar Beacon. Eat in, take away or order delivery. View Pier Vista’s menu, prices, opening updates and directions.",
+      "Enjoy traditional fish and chips opposite Redcar Beacon. Eat in or take away. View Pier Vista’s menu, prices, opening updates and directions.",
     images: ["/images/fish-boxes.jpg"],
   },
   alternates: {

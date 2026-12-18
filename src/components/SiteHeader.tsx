@@ -64,14 +64,12 @@ export default function SiteHeader() {
           >
             Hours
           </Link>
-          <a
-            href="https://www.just-eat.co.uk/restaurants-pier-vista-redcar/menu"
-            target="_blank"
-            rel="noopener noreferrer"
+          <Link
+            href="/fish-and-chips-redcar-seafront"
             className="rounded-xl border border-white/10 bg-white/[0.04] px-2 py-2 hover:border-amber-300/40 hover:text-white"
           >
-            Delivery
-          </a>
+            Guide
+          </Link>
         </div>
       </nav>
     </header>

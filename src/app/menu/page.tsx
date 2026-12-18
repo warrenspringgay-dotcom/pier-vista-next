@@ -82,7 +82,7 @@ const menuSections: { title: string; intro: string; items: MenuItem[] }[] = [
 export const metadata: Metadata = {
   title: { absolute: "Fish & Chips Menu & Prices Redcar | Pier Vista" },
   description:
-    "View fish and chips, kids meals, sides and specials at Pier Vista, opposite Redcar Beacon. Check menu prices, opening updates and delivery availability.",
+    "View fish and chips, kids meals, sides and specials at Pier Vista, opposite Redcar Beacon. Check menu prices, opening updates and directions.",
   alternates: {
     canonical: pageUrl,
   },
@@ -249,7 +249,7 @@ export default function MenuPage() {
             </p>
 
             <div className="mt-8 flex flex-wrap gap-3">
-              <a href="https://www.just-eat.co.uk/restaurants-pier-vista-redcar/menu" target="_blank" rel="noopener noreferrer" className="rounded-2xl bg-amber-400 px-6 py-3 font-black text-black">Order on Just Eat</a>
+              <a href="/#opening-times" className="rounded-2xl border border-white/20 px-6 py-3 font-black text-white hover:bg-white/10">Check Opening Times</a>
               <a
                 href={seafrontGuideUrl}
                 className="rounded-2xl bg-amber-400 px-6 py-3 font-black text-black shadow-lg shadow-amber-400/20 transition hover:bg-amber-300"

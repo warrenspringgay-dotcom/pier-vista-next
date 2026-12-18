@@ -28,12 +28,12 @@ const SITE_URL = "https://www.fishandchipsredcar.co.uk";
 export const metadata: Metadata = {
   title: { absolute: "Fish & Chips Redcar Seafront | Pier Vista" },
   description:
-    "Enjoy traditional fish and chips opposite Redcar Beacon. Eat in, take away or order delivery. View Pier Vista’s menu, prices, opening updates and directions.",
+    "Enjoy traditional fish and chips opposite Redcar Beacon. Eat in or take away. View Pier Vista’s menu, prices, opening updates and directions.",
   alternates: { canonical: SITE_URL },
   openGraph: {
     title: "Fish & Chips Redcar Seafront | Pier Vista",
     description:
-      "Enjoy traditional fish and chips opposite Redcar Beacon. Eat in, take away or order delivery. View Pier Vista’s menu, prices, opening updates and directions.",
+      "Enjoy traditional fish and chips opposite Redcar Beacon. Eat in or take away. View Pier Vista’s menu, prices, opening updates and directions.",
     url: SITE_URL,
     siteName: "Pier Vista Fish & Chips",
     type: "website",
@@ -61,7 +61,6 @@ const FACEBOOK_URL = "https://www.facebook.com/piervista";
 const GOOGLE_REVIEW_URL = "https://g.page/r/CUMiWx0cA4MWEBM/review";
 const BUSINESS_EMAIL = "info@fishandchipsredcar.co.uk";
 const MENU_PAGE_URL = "/menu";
-const DELIVERY_URL = "https://www.just-eat.co.uk/restaurants-pier-vista-redcar/menu";
 const SEAFRONT_GUIDE_URL = "/fish-and-chips-redcar-seafront";
 const BUSINESS_ADDRESS = "Redcar Seafront, Redcar TS10 3AA";
 const STONEHOUSES_URL = "https://www.stonehouseschipshop.co.uk";
@@ -226,6 +225,10 @@ const faqs = [
       "Yes. You can order takeaway fish and chips from Pier Vista and enjoy them on Redcar seafront, or sit inside when seating is available.",
   },
   {
+    question: "Do you offer home delivery?",
+    answer: "No. Please visit us for takeaway fish and chips or eat in when seating is available.",
+  },
+  {
     question: "Are you near Redcar Beacon and Majuba Beach?",
     answer:
       "Yes. Pier Vista is directly opposite Redcar Beacon and close to Majuba Beach, the promenade, amusements and nearby parking.",
@@ -277,7 +280,6 @@ const structuredData = {
       hasMenu: `${SITE_URL}/menu`,
       hasMap: GOOGLE_MAPS_DIRECTIONS_URL,
       menu: `${SITE_URL}/menu`,
-      potentialAction: { "@type": "OrderAction", target: DELIVERY_URL },
       keywords:
         "fish and chips Redcar, Redcar seafront fish and chips, chip shop near Redcar Beacon, Pier Vista Fish and Chips",
       amenityFeature: [
@@ -406,7 +408,7 @@ function HeroSection() {
           <p className="mt-6 max-w-2xl text-lg leading-8 text-zinc-300 md:text-xl">
             Freshly cooked cod and chips from a family-run Redcar chippy,
             established in 2013 and located directly opposite Redcar Beacon.
-            Sit inside, enjoy takeaway by the sea or check delivery availability via Just Eat.
+            Sit inside or enjoy freshly cooked takeaway by the sea.
           </p>
 
           <div className="mt-8 flex flex-wrap gap-3">
@@ -424,7 +426,6 @@ function HeroSection() {
             >
               Get Directions
             </a>
-            <a href={DELIVERY_URL} target="_blank" rel="noopener noreferrer" className="rounded-2xl border border-amber-400/30 bg-amber-400/10 px-6 py-3 font-black text-amber-200 transition hover:bg-amber-400/20">Order Delivery</a>
             <a href={SEAFRONT_GUIDE_URL} className="rounded-2xl border border-white/20 px-6 py-3 font-black text-white hover:bg-white/10">Seafront Guide</a>
             <a
               href={FACEBOOK_URL}
