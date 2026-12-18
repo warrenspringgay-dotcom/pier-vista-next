@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
+import SiteHeader from "@/components/SiteHeader";
+import SiteFooter from "@/components/SiteFooter";
 import {
   Accessibility,
   Baby,
@@ -26,9 +28,9 @@ const majubaQuery = encodeURIComponent("Majuba Road Car Park Redcar TS10 5BJ");
 const majubaMapsUrl = `https://www.google.com/maps/search/?api=1&query=${majubaQuery}`;
 
 export const metadata: Metadata = {
-  title: { absolute: "Redcar Seafront Guide | Parking & Fish and Chips | Pier Vista" },
+  title: { absolute: "Redcar Seafront Fish & Chips, Parking & Beach | Pier Vista" },
   description:
-    "Traditional fish and chips on Redcar seafront, directly opposite the Redcar Beacon. Seating inside, takeaway available, dog friendly, disabled access and nearby parking at Majuba.",
+    "Planning a Redcar beach visit? Find fish and chips opposite Redcar Beacon, indoor seating, takeaway, dog-friendly service, opening updates and parking.",
   alternates: {
     canonical: pageUrl,
   },
@@ -233,6 +235,7 @@ export default function FishAndChipsRedcarSeafrontPage() {
         }}
       />
 
+      <SiteHeader />
       <section className="relative isolate overflow-hidden border-b border-amber-400/20">
         <ScalePattern />
         <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_left,rgba(251,191,36,0.18),transparent_38%),linear-gradient(to_bottom,rgba(7,9,11,0.2),#07090b)]" />
@@ -262,6 +265,7 @@ export default function FishAndChipsRedcarSeafrontPage() {
             </p>
 
             <div className="mt-8 flex flex-wrap gap-3">
+              <a href="/#opening-times" className="rounded-2xl border border-white/20 px-6 py-3 font-black text-white">Check Opening Times</a>
               <a
                 href="/menu"
                 className="rounded-2xl bg-amber-400 px-6 py-3 font-black text-black shadow-lg shadow-amber-400/20 transition hover:bg-amber-300"
@@ -525,6 +529,7 @@ export default function FishAndChipsRedcarSeafrontPage() {
           ))}
         </div>
       </section>
+      <SiteFooter />
     </main>
   );
 }

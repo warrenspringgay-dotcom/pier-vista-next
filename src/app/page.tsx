@@ -26,14 +26,14 @@ type MenuItem = {
 const SITE_URL = "https://www.fishandchipsredcar.co.uk";
 
 export const metadata: Metadata = {
-  title: { absolute: "Pier Vista Fish & Chips | Redcar Seafront" },
+  title: { absolute: "Fish & Chips Redcar Seafront | Pier Vista" },
   description:
-    "Traditional fish and chips on Redcar seafront, opposite Redcar Beacon. Family run since 2013 with indoor seating, takeaway, kids meals, high chairs and proper cod & chips.",
+    "Enjoy traditional fish and chips opposite Redcar Beacon. Eat in, take away or order delivery. View Pier Vista’s menu, prices, opening updates and directions.",
   alternates: { canonical: SITE_URL },
   openGraph: {
-    title: "Pier Vista Fish & Chips Redcar | Redcar Seafront",
+    title: "Fish & Chips Redcar Seafront | Pier Vista",
     description:
-      "Family-run fish and chips on Redcar seafront, opposite Redcar Beacon. Indoor seating, takeaway, kids meals and proper cod & chips.",
+      "Enjoy traditional fish and chips opposite Redcar Beacon. Eat in, take away or order delivery. View Pier Vista’s menu, prices, opening updates and directions.",
     url: SITE_URL,
     siteName: "Pier Vista Fish & Chips",
     type: "website",
@@ -61,6 +61,7 @@ const FACEBOOK_URL = "https://www.facebook.com/piervista";
 const GOOGLE_REVIEW_URL = "https://g.page/r/CUMiWx0cA4MWEBM/review";
 const BUSINESS_EMAIL = "info@fishandchipsredcar.co.uk";
 const MENU_PAGE_URL = "/menu";
+const DELIVERY_URL = "https://www.just-eat.co.uk/restaurants-pier-vista-redcar/menu";
 const SEAFRONT_GUIDE_URL = "/fish-and-chips-redcar-seafront";
 const BUSINESS_ADDRESS = "Redcar Seafront, Redcar TS10 3AA";
 const STONEHOUSES_URL = "https://www.stonehouseschipshop.co.uk";
@@ -276,6 +277,7 @@ const structuredData = {
       hasMenu: `${SITE_URL}/menu`,
       hasMap: GOOGLE_MAPS_DIRECTIONS_URL,
       menu: `${SITE_URL}/menu`,
+      potentialAction: { "@type": "OrderAction", target: DELIVERY_URL },
       keywords:
         "fish and chips Redcar, Redcar seafront fish and chips, chip shop near Redcar Beacon, Pier Vista Fish and Chips",
       amenityFeature: [
@@ -398,13 +400,13 @@ function HeroSection() {
           </p>
 
           <h1 className="max-w-3xl font-serif text-5xl font-black leading-[0.95] tracking-tight md:text-7xl">
-            Pier Vista Fish & Chips on Redcar Seafront
+            Traditional Fish & Chips on Redcar Seafront
           </h1>
 
           <p className="mt-6 max-w-2xl text-lg leading-8 text-zinc-300 md:text-xl">
             Freshly cooked cod and chips from a family-run Redcar chippy,
             established in 2013 and located directly opposite Redcar Beacon.
-            Sit inside or take your fish and chips onto the seafront.
+            Sit inside, enjoy takeaway by the sea or check delivery availability via Just Eat.
           </p>
 
           <div className="mt-8 flex flex-wrap gap-3">
@@ -422,12 +424,8 @@ function HeroSection() {
             >
               Get Directions
             </a>
-            <a
-              href={SEAFRONT_GUIDE_URL}
-              className="rounded-2xl border border-amber-400/30 bg-amber-400/10 px-6 py-3 font-black text-amber-200 transition hover:bg-amber-400/20"
-            >
-              Seafront Guide
-            </a>
+            <a href={DELIVERY_URL} target="_blank" rel="noopener noreferrer" className="rounded-2xl border border-amber-400/30 bg-amber-400/10 px-6 py-3 font-black text-amber-200 transition hover:bg-amber-400/20">Order Delivery</a>
+            <a href={SEAFRONT_GUIDE_URL} className="rounded-2xl border border-white/20 px-6 py-3 font-black text-white hover:bg-white/10">Seafront Guide</a>
             <a
               href={FACEBOOK_URL}
               target="_blank"
@@ -734,7 +732,7 @@ function SocialSection() {
 
 function OpeningTimesSection() {
   return (
-    <section id="opening-times" className="mx-auto max-w-7xl px-5 py-16 md:px-8">
+    <section id="opening-times" className="scroll-mt-32 mx-auto max-w-7xl px-5 py-16 md:px-8">
       <div className="grid gap-6 lg:grid-cols-[0.95fr_1.05fr]">
         <div className="rounded-[2rem] border border-amber-400/20 bg-zinc-950 p-8 shadow-2xl">
           <p className="text-xs font-black uppercase tracking-[0.35em] text-amber-300">
@@ -858,7 +856,7 @@ function FreshlyCookedSection() {
 
 function VisitSection() {
   return (
-    <section id="visit" className="bg-[#07090b] px-5 py-20 md:px-8">
+    <section id="visit" className="scroll-mt-32 bg-[#07090b] px-5 py-20 md:px-8">
       <div className="mx-auto max-w-7xl">
         <div className="mx-auto mb-10 max-w-3xl text-center">
           <p className="text-xs font-black uppercase tracking-[0.35em] text-amber-300">
@@ -1035,7 +1033,7 @@ function SisterShopSection() {
             </h2>
             <p className="mt-5 max-w-2xl text-lg leading-8 text-zinc-300">
               Visit our sister shop, Stonehouse’s Fish &amp; Chips in Lingdale.
-              Family run since 1999, Stonehouse’s serves local families and nearby
+              In the same family for over 150 years and still cooking traditionally in beef dripping, Stonehouse’s serves local families and nearby
               villages with freshly cooked fish and chips, meal deals and familiar
               chip-shop favourites.
             </p>
@@ -1142,7 +1140,7 @@ function ReviewSection() {
 
 function ContactEnquiriesSection() {
   return (
-    <section id="contact" className="mx-auto max-w-7xl px-5 py-20 md:px-8">
+    <section id="contact" className="scroll-mt-32 mx-auto max-w-7xl px-5 py-20 md:px-8">
       <div className="overflow-hidden rounded-[2rem] border border-amber-400/25 bg-zinc-950 shadow-2xl">
         <div className="grid gap-0 lg:grid-cols-[1fr_0.9fr]">
           <div className="p-8 md:p-12">
@@ -1227,7 +1225,7 @@ function ContactEnquiriesSection() {
 
 function FaqSection() {
   return (
-    <section id="faq" className="mx-auto max-w-7xl px-5 py-20 md:px-8">
+    <section id="faq" className="scroll-mt-32 mx-auto max-w-7xl px-5 py-20 md:px-8">
       <div className="mx-auto mb-10 max-w-3xl text-center">
         <p className="text-xs font-black uppercase tracking-[0.35em] text-amber-300">
           Visitor Questions

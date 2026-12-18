@@ -37,10 +37,10 @@ export default function SiteHeader() {
         </nav>
 
         <Link
-          href="/#contact"
+          href="/menu"
           className="shrink-0 rounded-xl bg-amber-400 px-4 py-2 text-sm font-black text-black hover:bg-amber-300"
         >
-          Contact Us
+          View Menu
         </Link>
       </div>
 
@@ -53,24 +53,24 @@ export default function SiteHeader() {
             Menu
           </Link>
           <Link
-            href="/fish-and-chips-redcar-seafront"
+            href="/#visit"
             className="rounded-xl border border-white/10 bg-white/[0.04] px-2 py-2 hover:border-amber-300/40 hover:text-white"
           >
-            Guide
+            Directions
           </Link>
           <Link
-            href="/#contact"
+            href="/#opening-times"
             className="rounded-xl border border-amber-400/30 bg-amber-400/10 px-2 py-2 text-amber-200 hover:border-amber-300/60 hover:text-amber-100"
           >
-            Contact
+            Hours
           </Link>
           <a
-            href={FACEBOOK_URL}
+            href="https://www.just-eat.co.uk/restaurants-pier-vista-redcar/menu"
             target="_blank"
             rel="noopener noreferrer"
             className="rounded-xl border border-white/10 bg-white/[0.04] px-2 py-2 hover:border-amber-300/40 hover:text-white"
           >
-            Facebook
+            Delivery
           </a>
         </div>
       </nav>

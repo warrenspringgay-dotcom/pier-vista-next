@@ -6,11 +6,11 @@ const siteUrl = "https://www.fishandchipsredcar.co.uk";
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: "Pier Vista Fish & Chips | Fish and Chips Redcar Seafront",
+    default: "Fish & Chips Redcar Seafront | Pier Vista",
     template: "%s | Pier Vista Fish & Chips",
   },
   description:
-    "Traditional fish and chips on Redcar seafront, directly opposite the Redcar Beacon. Family run since 2013 with seating inside, disabled access, dog friendly service and a 5-star food hygiene rating.",
+    "Enjoy traditional fish and chips opposite Redcar Beacon. Eat in, take away or order delivery. View Pier Vista’s menu, prices, opening updates and directions.",
   keywords: [
     "fish and chips Redcar",
     "Redcar fish and chips",
@@ -25,9 +25,9 @@ export const metadata: Metadata = {
     "dog friendly fish and chips Redcar",
   ],
   openGraph: {
-    title: "Pier Vista Fish & Chips | Redcar Seafront",
+    title: "Fish & Chips Redcar Seafront | Pier Vista",
     description:
-      "Traditional fish and chips on Redcar seafront, directly opposite the Redcar Beacon.",
+      "Enjoy traditional fish and chips opposite Redcar Beacon. Eat in, take away or order delivery. View Pier Vista’s menu, prices, opening updates and directions.",
     url: siteUrl,
     siteName: "Pier Vista Fish & Chips",
     images: [
@@ -43,9 +43,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Pier Vista Fish & Chips | Redcar Seafront",
+    title: "Fish & Chips Redcar Seafront | Pier Vista",
     description:
-      "Traditional fish and chips on Redcar seafront, directly opposite the Redcar Beacon.",
+      "Enjoy traditional fish and chips opposite Redcar Beacon. Eat in, take away or order delivery. View Pier Vista’s menu, prices, opening updates and directions.",
     images: ["/images/fish-boxes.jpg"],
   },
   alternates: {
