@@ -82,7 +82,6 @@ const menuSections: { title: string; intro: string; items: MenuItem[] }[] = [
       { name: "Cod & Chips", price: "£11.00" },
       { name: "Cod", price: "£8.10" },
       { name: "Chips", price: "£3.10 / £3.50" },
-      { name: "Chip Buttie", price: "£3.60 / £4.10" },
       { name: "Scampi, Chips & Mushy Peas", price: "£8.00" },
     ],
   },

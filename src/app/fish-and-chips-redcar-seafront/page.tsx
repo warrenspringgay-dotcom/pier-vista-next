@@ -581,7 +581,7 @@ export default function FishAndChipsRedcarSeafrontPage() {
             </h2>
 
             <p className="mt-5 text-lg leading-8 text-zinc-300">
-              Our menu includes cod and chips, chips, chip butties, scampi,
+              Our menu includes cod and chips, chips, scampi,
               sausage, fishcake, sauces, mushy peas, gravy, curry, kids meals,
               drinks and pensioners specials. It is a proper seafront fish and
               chip menu built around familiar favourites.
