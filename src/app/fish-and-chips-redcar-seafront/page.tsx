@@ -10,7 +10,14 @@ import {
   ExternalLink,
   MapPin,
   ShieldCheck,
-  Star,
+  FerrisWheel,
+  Flag,
+  Gamepad2,
+  Camera,
+  Telescope,
+  Anchor,
+  Film,
+  IceCreamCone,
   Utensils,
   Waves,
 } from "lucide-react";
@@ -28,16 +35,16 @@ const majubaQuery = encodeURIComponent("Majuba Road Car Park Redcar TS10 5BJ");
 const majubaMapsUrl = `https://www.google.com/maps/search/?api=1&query=${majubaQuery}`;
 
 export const metadata: Metadata = {
-  title: { absolute: "Redcar Seafront Fish & Chips, Parking & Beach | Pier Vista" },
+  title: { absolute: "Things to Do in Redcar | Seafront Visitor Guide | Pier Vista" },
   description:
-    "Planning a Redcar beach visit? Find fish and chips opposite Redcar Beacon, indoor seating, takeaway, dog-friendly service, opening updates and parking.",
+    "Plan a Redcar seaside day out: beaches, amusement arcades, summer rides, penguin statues, adventure golf, the Beacon, parking and traditional fish and chips.",
   alternates: {
     canonical: pageUrl,
   },
   openGraph: {
-    title: "Fish and Chips Redcar Seafront | Pier Vista Fish & Chips",
+    title: "Things to Do in Redcar | Pier Vista Visitor Guide",
     description:
-      "Visit Pier Vista for traditional fish and chips on Redcar seafront, opposite the Redcar Beacon and close to Majuba Beach.",
+      "Discover Redcar’s beaches, arcades, penguin attractions and seaside favourites with our local visitor guide.",
     url: pageUrl,
     siteName: "Pier Vista Fish & Chips",
     images: [
@@ -53,14 +60,26 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Fish and Chips Redcar Seafront | Pier Vista Fish & Chips",
+    title: "Things to Do in Redcar | Pier Vista Visitor Guide",
     description:
-      "Traditional fish and chips on Redcar seafront, directly opposite the Redcar Beacon.",
+      "Explore Redcar seafront, family attractions and traditional fish and chips at Pier Vista.",
     images: ["/images/fish-boxes.jpg"],
   },
 };
 
 const faqs = [
+  {
+    question: "What is there to do in Redcar with children?",
+    answer: "Build sandcastles on Redcar Beach, visit the amusement arcades, find the penguin statues, play adventure golf at Majuba and enjoy the small fairground rides when operating in summer.",
+  },
+  {
+    question: "Where are the penguins and mini golf in Redcar?",
+    answer: "The penguin sculptures are by Newcomen Terrace on the promenade. Frosty Penguin’s Putting Adventure is a separate 18-hole mini golf attraction on Majuba Road, beside a nautical-themed playground.",
+  },
+  {
+    question: "What can you do in Redcar when it rains?",
+    answer: "Explore the indoor amusement arcades or catch a film at the Regent Cinema. The Zetland Lifeboat Museum is another option when open. Check current opening times before travelling.",
+  },
   {
     question: "Where can I get fish and chips on Redcar seafront?",
     answer:
@@ -155,19 +174,21 @@ const structuredData = {
       "@type": "WebPage",
       "@id": `${pageUrl}#webpage`,
       url: pageUrl,
-      name: "Fish and Chips on Redcar Seafront",
+      name: "Things to Do in Redcar: Seafront Visitor Guide",
       isPartOf: {
         "@id": `${siteUrl}/#website`,
       },
       about: {
-        "@id": `${siteUrl}/#restaurant`,
+        "@type": "Place",
+        name: "Redcar seafront",
       },
+      mentions: { "@id": `${siteUrl}/#restaurant` },
       primaryImageOfPage: {
         "@type": "ImageObject",
         url: `${siteUrl}/images/fish-boxes.jpg`,
       },
       description:
-        "A visitor guide to Pier Vista Fish & Chips on Redcar seafront, opposite the Redcar Beacon and close to Majuba Beach.",
+        "A local guide to Redcar seafront, beaches, family attractions, maritime heritage, parking and fish and chips at Pier Vista.",
     },
     {
       "@type": "FAQPage",
@@ -183,6 +204,81 @@ const structuredData = {
     },
   ],
 };
+
+const attractions = [
+  {
+    icon: Waves,
+    title: "Redcar Beach & Majuba",
+    detail: "Beach and promenade",
+    text: "Bring a bucket and spade for a day on the sand, or stroll along the Esplanade towards Majuba Beach. There is plenty of space to stretch your legs, enjoy the sea breeze and take in the North Sea coastline.",
+    url: "https://redcarcleveland.co.uk/enjoy/redcar/",
+    link: "Explore Redcar’s coast",
+  },
+  {
+    icon: Gamepad2,
+    title: "Seafront amusement arcades",
+    detail: "Indoor family fun",
+    text: "No seaside trip is complete without a few goes on the penny pushers. Redcar’s arcades, including Playland, offer classic 2p machines, claw games, video games and rainy-day entertainment.",
+    url: "https://familyentertainmentcentres.com/venue/playland-redcar/",
+    link: "Playland information",
+  },
+  {
+    icon: FerrisWheel,
+    title: "Little fairground rides",
+    detail: "Seasonal summer fun",
+    text: "Look out for the small children’s fairground rides along the seafront during the warmer months and school holidays. Perfect for adding a little excitement to a beach day. Availability depends on the season, operators and weather.",
+    url: "https://teesvalley-ca.gov.uk/visit/get-inspired/classic-seaside-fun-best-amusements-to-visit-this-summer-in-tees-valley/",
+    link: "Discover seaside amusements",
+  },
+  {
+    icon: Flag,
+    title: "Frosty Penguin’s adventure golf",
+    detail: "18-hole mini golf",
+    text: "Challenge the family at Frosty Penguin’s Putting Adventure on Majuba Road. This polar-themed mini golf course makes a fun change from the beach, with a nautical playground next door for younger visitors.",
+    url: "https://redcarcleveland.co.uk/enjoy/frosty-penguins-putting-adventure/",
+    link: "Mini golf visitor information",
+  },
+  {
+    icon: Camera,
+    title: "Redcar’s penguin statues",
+    detail: "Free photo stop",
+    text: "Follow the promenade towards Newcomen Terrace and seek out Redcar’s famous family of penguins. Look for the group gathered around a signpost and the pair gazing out to sea. They’re a lovely free photo opportunity and a fun little mission for the kids.",
+    url: "https://redcarcleveland.co.uk/enjoy/family-of-penguins/",
+    link: "Find the penguin sculptures",
+  },
+  {
+    icon: Telescope,
+    title: "Redcar Beacon",
+    detail: "Coastal landmark",
+    text: "Redcar’s distinctive vertical pier stands opposite Pier Vista. The viewing platform offers panoramic views over the coastline and town when open. The tower also lights up in the evenings. Check access and weather conditions before visiting.",
+    url: "https://redcarcleveland.co.uk/enjoy/redcar-beacon/",
+    link: "Beacon visitor information",
+  },
+  {
+    icon: Anchor,
+    title: "Zetland Lifeboat Museum",
+    detail: "Local maritime history",
+    text: "Discover the Zetland, built in 1802 and regarded as the world’s oldest surviving lifeboat. The seafront museum tells the story of Redcar’s remarkable maritime heritage through displays, photographs and artefacts. Admission is free; check seasonal opening times.",
+    url: "https://redcarcleveland.co.uk/enjoy/zetland-lifeboat-museum-redcar-heritage-centre/",
+    link: "Museum visitor information",
+  },
+  {
+    icon: Film,
+    title: "The Regent Cinema",
+    detail: "Films by the sea",
+    text: "Right beside the Beacon, Redcar’s Art Deco-style three-screen cinema is a great option for a rainy afternoon or an evening out after a day on the coast.",
+    url: "https://redcarcleveland.co.uk/enjoy/regent-cinema/",
+    link: "Cinema visitor information",
+  },
+  {
+    icon: IceCreamCone,
+    title: "Try a Redcar Lemon Top",
+    detail: "A local seaside tradition",
+    text: "Save room for Redcar’s famous Lemon Top: vanilla ice cream crowned with a refreshing lemon sorbet. Enjoy one from a local ice cream shop as you wander along the promenade.",
+    url: "https://redcarcleveland.co.uk/enjoy/redcar/",
+    link: "More local highlights",
+  },
+];
 
 const highlights = [
   {
@@ -249,29 +345,21 @@ export default function FishAndChipsRedcarSeafrontPage() {
               ← Back to Pier Vista
             </a>
 
-            <p className="mb-5 inline-flex items-center gap-2 rounded-full border border-amber-300/40 bg-amber-300/10 px-4 py-2 text-xs font-bold uppercase tracking-[0.26em] text-amber-200">
-              <Star className="h-4 w-4" />
-              Redcar Seafront Fish & Chips
-            </p>
-
-            <h1 className="max-w-4xl font-serif text-5xl font-black leading-[0.95] tracking-tight md:text-7xl">
-              Fish and Chips on Redcar Seafront
+            <h1 className="max-w-4xl font-serif text-5xl font-black leading-tight tracking-tight md:text-6xl">
+              Things to do in Redcar
             </h1>
 
             <p className="mt-6 max-w-2xl text-lg leading-8 text-zinc-300 md:text-xl">
-              Visit Pier Vista Fish & Chips for traditional fish and chips on
-              Redcar seafront, directly opposite the Redcar Beacon and close to
-              Majuba Beach, the promenade, amusements and family attractions.
+              A local’s guide to a proper seaside day out. From sandy beaches
+              and traditional amusement arcades to penguin spotting, adventure golf
+              and the Redcar Beacon, there’s plenty to explore on our doorstep.
+              Finish your visit with fish and chips at Pier Vista, right on the front.
             </p>
 
             <div className="mt-8 flex flex-wrap gap-3">
-              <a href="/#opening-times" className="rounded-2xl border border-white/20 px-6 py-3 font-black text-white">Check Opening Times</a>
-              <a
-                href="/menu"
-                className="rounded-2xl bg-amber-400 px-6 py-3 font-black text-black shadow-lg shadow-amber-400/20 transition hover:bg-amber-300"
-              >
-                View Menu
-              </a>
+              <a href="#things-to-do" className="rounded-2xl bg-amber-400 px-6 py-3 font-black text-black hover:bg-amber-300">Explore Things to Do</a>
+              <a href="#parking" className="rounded-2xl border border-white/20 px-6 py-3 font-black text-white hover:bg-white/10">Parking &amp; Planning</a>
+              <a href="/menu" className="rounded-2xl border border-white/20 px-6 py-3 font-black text-white hover:bg-white/10">View Menu</a>
               <a
                 href={googleMapsUrl}
                 target="_blank"
@@ -297,6 +385,39 @@ export default function FishAndChipsRedcarSeafrontPage() {
               />
             </div>
           </div>
+        </div>
+      </section>
+
+      <section id="things-to-do" className="mx-auto max-w-7xl scroll-mt-36 px-5 py-16 md:px-8 md:py-20">
+        <h2 className="font-serif text-4xl font-black md:text-5xl">What to see and do on Redcar seafront</h2>
+        <p className="mt-4 max-w-3xl text-lg leading-8 text-zinc-300">
+          Whether you’re here with the kids, walking the coast or escaping for a
+          weekend, these are some of the best reasons to visit Redcar.
+        </p>
+        <div className="mt-9 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+          {attractions.map(({ icon: Icon, title, detail, text, url, link }) => (
+            <article key={title} className="flex flex-col rounded-3xl border border-white/10 bg-white/[0.04] p-6">
+              <Icon aria-hidden="true" className="mb-4 h-9 w-9 text-amber-300" />
+              <p className="text-sm font-semibold text-amber-200">{detail}</p>
+              <h3 className="mt-2 font-serif text-2xl font-black">{title}</h3>
+              <p className="mt-3 flex-1 leading-7 text-zinc-300">{text}</p>
+              <a href={url} target="_blank" rel="noopener noreferrer" className="mt-5 inline-flex items-center gap-2 text-sm font-bold text-amber-300 underline-offset-4 hover:underline">
+                {link}<ExternalLink aria-hidden="true" className="h-4 w-4 shrink-0" />
+              </a>
+            </article>
+          ))}
+        </div>
+        <div className="mt-8 rounded-3xl border border-amber-400/20 bg-amber-400/[0.06] p-6 md:p-8">
+          <h3 className="font-serif text-2xl font-black">Make a day of it</h3>
+          <p className="mt-3 max-w-4xl leading-7 text-zinc-300">
+            Start at Majuba with a beach walk or a round of mini golf, spot the penguins
+            on your way towards the Beacon, then enjoy fish and chips at Pier Vista.
+            Let the kids spend some pocket money in the arcades and round off the day
+            with a Lemon Top. If the weather turns, there is the cinema or the museum
+            to explore when open. Check individual attractions before travelling,
+            especially outside the summer season.
+          </p>
+          <a href="/#opening-times" className="mt-5 inline-flex rounded-2xl bg-amber-400 px-5 py-3 font-black text-black hover:bg-amber-300">Check Pier Vista’s opening times</a>
         </div>
       </section>
 
@@ -375,7 +496,7 @@ export default function FishAndChipsRedcarSeafrontPage() {
         </div>
       </section>
 
-      <section className="border-y border-white/10 bg-zinc-950/80 py-20">
+      <section id="parking" className="scroll-mt-36 border-y border-white/10 bg-zinc-950/80 py-20">
         <div className="mx-auto max-w-7xl px-5 md:px-8">
           <div className="mx-auto mb-10 max-w-3xl text-center">
             <p className="text-xs font-black uppercase tracking-[0.35em] text-amber-300">
@@ -513,7 +634,7 @@ export default function FishAndChipsRedcarSeafrontPage() {
             FAQs
           </p>
           <h2 className="mt-3 font-serif text-4xl font-black md:text-5xl">
-            Visiting Pier Vista
+            Visiting Redcar &amp; Pier Vista
           </h2>
         </div>
 
