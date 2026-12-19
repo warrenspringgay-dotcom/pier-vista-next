@@ -66,7 +66,7 @@ const menuSections: { title: string; intro: string; items: MenuItem[] }[] = [
       {
         name: "Kids Box Meal",
         price: "£5.50",
-        note: "Sausage, spam, chicken nuggets or fishcake with chips & drink",
+        note: "Chicken nuggets, spam, sausage, cheesy or fishcake with chips & drink",
       },
       { name: "Kids Fish & Chips", price: "£6.50" },
       {
