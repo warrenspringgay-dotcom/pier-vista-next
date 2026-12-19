@@ -503,6 +503,13 @@ function IntroSection() {
                 high chairs available and a dog-friendly approach for visitors
                 enjoying Redcar with the whole family.
               </p>
+
+              <div className="rounded-2xl border border-amber-400/20 bg-white/[0.04] p-5">
+                <h3 className="font-serif text-xl font-bold text-white">Our approach to food hygiene</h3>
+                <p className="mt-2 text-base leading-7 text-zinc-300">
+                  We use <a href="https://temptake.com/" className="font-bold text-amber-300 underline underline-offset-4 hover:text-amber-200">TempTake</a> to manage our kitchen temperature checks, cleaning schedules and allergen records. Developed by our own business owner, it is designed around the everyday needs of a working kitchen.
+                </p>
+              </div>
             </div>
 
             <div className="mt-8 flex flex-wrap gap-3">
